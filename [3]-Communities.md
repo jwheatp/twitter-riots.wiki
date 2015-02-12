@@ -1,3 +1,3 @@
 # Detecting communities
 
-wip
+## First approach : Hashtags
