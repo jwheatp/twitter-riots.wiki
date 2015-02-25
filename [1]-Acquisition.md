@@ -11,14 +11,20 @@ The IDs are taken from the following [blog](http://inkdroid.org/journal/2014/08/
 The dataset gathers ~27 millions tweets from the 2014 Ferguson riots, which happen in two waves. A first part of the dataset is for the August events, and the other part the November events.
 
 The following information is extracted :
+
+### Tweet
 * id, date, author id, text
 * if it is a reply, the recipient tweet and user
-* retweet count
-* favorite count
+* retweet count, favorite count
 * if it is a retweet or not
 * language of the tweet
 * source (device used)
 * if geolocated, latitude and longitude
 
-,is_reply,in_reply_to,in_reply_to_u,retweet_count,favorite_count,ht,url_l,medias_l,lang,source,geo,lon,la
-t
+### User
+* id, name, screen name, date of sign up
+* location
+* tweets count
+* followers count, friends count
+* favorites count, listed count
+* time zone
