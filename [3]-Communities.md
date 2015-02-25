@@ -2,7 +2,9 @@
 
 ## First approach : Hashtags
 
-Algorithm :
+**Idea** : Show the most used hashtags combinaisons.
+
+**Algorithm** :
 ```
 input : tweets
 output : graph
@@ -20,3 +22,7 @@ for each tweet
             increase weight of the couple edge in G      
 
 ```
+**Visualization** : 
+In our example only the top 100 weighted edges are shown. 
+
+
