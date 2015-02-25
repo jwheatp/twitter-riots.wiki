@@ -23,6 +23,6 @@ for each tweet
 
 ```
 **Visualization** : 
-Hashtag graph for the August 18. In our example only the top 100 weighted edges are shown.
+Hashtag graph for the August 13. In our example only the top 100 weighted edges are shown.
 ![](http://i.imgur.com/jVb0UEv.png)
 
