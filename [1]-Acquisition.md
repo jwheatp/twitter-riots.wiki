@@ -8,7 +8,7 @@ The IDs are taken from the following [blog](http://inkdroid.org/journal/2014/08/
 
 ## Content
 
-The dataset gathers ~27 millions tweets from the 2014 Ferguson riots, which happen in two waves. A first part of the dataset is for the August events, and the other part the November events.
+The dataset gathers ~27 millions tweets from the 2014 Ferguson riots, which happen in two waves. They have been filtered as containing the word "Ferguson". A first part of the dataset is for the August events, and the other part the November events.
 
 The following information is extracted :
 
